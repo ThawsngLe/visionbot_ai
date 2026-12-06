@@ -1,0 +1,9 @@
+id: visionbot_ai
+name: VISION BOT AI
+version: 0.1.0
+author: kdi
+icon: app.png
+desc: Khoi hoi AI cho VISION BOT (may chu AI Vision Bot qua WiFi)
+repository: https://github.com/ThawsngLe/visionbot_ai
+files:
+  - vb_ai.py

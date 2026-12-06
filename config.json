@@ -1,0 +1,18 @@
+{
+    "name": "VISION BOT AI",
+    "description": "Khối hỏi AI cho robot VISION BOT: quyết định, nhìn ảnh, kiểm việc, tìm và tới vật, lệnh bằng lời (qua máy chủ AI Vision Bot)",
+    "repository": "https://github.com/ThawsngLe/visionbot_ai",
+    "libs": [
+        "vb_ai.py",
+        "vb_ai_truc_tiep.py"
+    ],
+    "blocks": [
+        "definition.js"
+    ],
+    "toolbox": "toolbox.xml",
+    "languages": {
+        "en": "languages/en.js",
+        "vi": "languages/vi.js"
+    },
+    "poster": "poster.png"
+}

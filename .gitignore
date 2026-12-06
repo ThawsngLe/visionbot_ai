@@ -1,0 +1,5 @@
+# khoa, token, mat khau: khong bao gio dua len repo
+*.env
+secrets/
+*.pyc
+__pycache__/

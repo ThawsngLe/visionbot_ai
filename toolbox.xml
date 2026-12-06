@@ -1,0 +1,161 @@
+<xml xmlns="https://developers.google.com/blockly/xml" id="toolbox" style="display: none">
+  <category id="vbai" name="{{VBAI_CAT}}" colour="#6d28d9" icon="robot">
+    <category id="vbai-ket-noi" name="{{VBAI_CAT_KET_NOI}}" colour="#1f7a8c" icon="wifi">
+      <block type="vbai_wifi">
+        <value name="SSID"><shadow type="text"><field name="TEXT">ten-wifi</field></shadow></value>
+        <value name="MATKHAU"><shadow type="text"><field name="TEXT">mat-khau</field></shadow></value>
+      </block>
+      <block type="vbai_cai_dat">
+        <value name="URL"><shadow type="text"><field name="TEXT">http://192.168.1.30:8620</field></shadow></value>
+        <value name="TOKEN"><shadow type="text"><field name="TEXT">token-cua-lop</field></shadow></value>
+        <value name="CAM_IP"><shadow type="text"><field name="TEXT">192.168.1.50</field></shadow></value>
+      </block>
+      <block type="vbai_chup_truoc" />
+    </category>
+    <category id="vbai-quyet-dinh" name="{{VBAI_CAT_QUYET_DINH}}" colour="#5b4fcf" icon="list-check">
+      <block type="vbai_tom_tat">
+        <value name="SIEU_AM"><shadow type="math_number"><field name="NUM">30</field></shadow></value>
+      </block>
+      <block type="vbai_lua_chon" />
+      <block type="vbai_chon_hanh_dong">
+        <value name="TRANG_THAI"><shadow type="text"><field name="TEXT">Siêu âm 30 cm, đường thông</field></shadow></value>
+        <value name="LUAT"><shadow type="text"><field name="TEXT">Siêu âm dưới 10 cm thì dừng. Đường thông thì đi thẳng. Không chắc thì hỏi người.</field></shadow></value>
+        <value name="LUA_CHON"><block type="vbai_lua_chon"></block></value>
+        <value name="NGUONG"><shadow type="math_number"><field name="NUM">0.7</field></shadow></value>
+      </block>
+      <block type="vbai_hoi_co_khong">
+        <field name="TEN">c1</field>
+        <value name="CAU_HOI"><shadow type="text"><field name="TEXT">Phía trước có vật cản không?</field></shadow></value>
+        <value name="TRANG_THAI"><shadow type="text"><field name="TEXT"></field></shadow></value>
+      </block>
+      <block type="vbai_hoi_chon">
+        <field name="TEN">c1</field>
+        <value name="CAU_HOI"><shadow type="text"><field name="TEXT">Rẽ hướng nào?</field></shadow></value>
+        <value name="LUA_CHON"><block type="vbai_lua_chon"></block></value>
+        <value name="TRANG_THAI"><shadow type="text"><field name="TEXT"></field></shadow></value>
+      </block>
+      <block type="vbai_cham_diem">
+        <field name="TEN">c1</field>
+        <value name="CAU_HOI"><shadow type="text"><field name="TEXT">Đường đi an toàn tới mức nào?</field></shadow></value>
+        <value name="MUC"><shadow type="text"><field name="TEXT">không an toàn,hơi an toàn,an toàn,rất an toàn</field></shadow></value>
+        <value name="TRANG_THAI"><shadow type="text"><field name="TEXT"></field></shadow></value>
+      </block>
+      <label text="{{VBAI_LABEL_KET_QUA}}" web-class="blockLabelStyle"></label>
+      <block type="vbai_da_chon" />
+      <block type="vbai_tin_cay" />
+      <block type="vbai_tu_lam">
+        <value name="NGUONG"><shadow type="math_number"><field name="NUM">0.7</field></shadow></value>
+      </block>
+      <block type="vbai_tra_loi_cau">
+        <field name="TEN">c1</field>
+      </block>
+      <block type="vbai_tin_cay_cau">
+        <field name="TEN">c1</field>
+      </block>
+      <block type="vbai_cau_la_co">
+        <field name="TEN">c1</field>
+        <value name="NGUONG"><shadow type="math_number"><field name="NUM">0.5</field></shadow></value>
+      </block>
+      <block type="vbai_loi" />
+      <block type="vbai_loi_noi_dung" />
+      <block type="vbai_thoi_gian" />
+    </category>
+    <category id="vbai-nhin" name="{{VBAI_CAT_NHIN}}" colour="#0d9488" icon="eye">
+      <block type="vbai_nhin_mau" />
+      <block type="vbai_nhin_cau">
+        <field name="TEN">c1</field>
+        <value name="CAU_HOI"><shadow type="text"><field name="TEXT">Trong ảnh có chai nhựa không?</field></shadow></value>
+      </block>
+      <block type="vbai_ket_qua_nhin" />
+      <block type="vbai_tin_cay_nhin" />
+      <block type="vbai_nhin_la">
+        <value name="GIA_TRI"><shadow type="text"><field name="TEXT">huu_co</field></shadow></value>
+      </block>
+      <block type="vbai_co_mat_nguoi" />
+    </category>
+    <category id="vbai-kiem" name="{{VBAI_CAT_KIEM}}" colour="#b45309" icon="clipboard-check">
+      <block type="vbai_kiem">
+        <value name="TEN_VAT"><shadow type="text"><field name="TEXT"></field></shadow></value>
+      </block>
+      <block type="vbai_kiem_vao_thung">
+        <value name="TEN_VAT"><shadow type="text"><field name="TEXT">chai nhựa</field></shadow></value>
+      </block>
+      <block type="vbai_viec_dat" />
+    </category>
+    <category id="vbai-tim-vat" name="{{VBAI_CAT_TIM_VAT}}" colour="#c2410c" icon="crosshairs">
+      <block type="vbai_tim_vat">
+        <value name="TEN"><shadow type="text"><field name="TEXT">chai nước</field></shadow></value>
+      </block>
+      <block type="vbai_thay_vat" />
+      <block type="vbai_goc_vat" />
+      <block type="vbai_khoang_cach_vat" />
+      <block type="vbai_gan_vat">
+        <value name="CM"><shadow type="math_number"><field name="NUM">12</field></shadow></value>
+      </block>
+      <block type="vbai_lai_toi_vat">
+        <value name="TEN"><shadow type="text"><field name="TEXT">chai nước</field></shadow></value>
+        <value name="DUNG_CACH"><shadow type="math_number"><field name="NUM">14</field></shadow></value>
+        <value name="TOC_DO"><shadow type="math_number"><field name="NUM">40</field></shadow></value>
+      </block>
+    </category>
+    <category id="vbai-sa-ban" name="{{VBAI_CAT_SA_BAN}}" colour="#7c3aed" icon="map">
+      <block type="vbai_tim_sa_ban">
+        <value name="TEN"><shadow type="text"><field name="TEXT">chai nước</field></shadow></value>
+      </block>
+      <block type="vbai_tim_sa_ban_rac" />
+      <block type="vbai_sa_ban_so_vat" />
+      <block type="vbai_sa_ban_vat">
+        <value name="THU_TU"><shadow type="math_number"><field name="NUM">1</field></shadow></value>
+      </block>
+      <block type="vbai_lenh_drive" />
+    </category>
+    <category id="vbai-lenh" name="{{VBAI_CAT_LENH}}" colour="#be185d" icon="comments">
+      <block type="vbai_thuc_hien_lenh">
+        <value name="CAU"><shadow type="text"><field name="TEXT">đi thẳng 30 cm rồi xoay trái 90 độ</field></shadow></value>
+        <value name="BAN_DO"><shadow type="text"><field name="TEXT"></field></shadow></value>
+      </block>
+      <block type="vbai_lenh">
+        <value name="CAU"><shadow type="text"><field name="TEXT">đi thẳng 30 cm</field></shadow></value>
+        <value name="BAN_DO"><shadow type="text"><field name="TEXT"></field></shadow></value>
+      </block>
+      <block type="vbai_chay_ke_hoach" />
+      <block type="vbai_ket_qua_ke_hoach" />
+      <block type="vbai_dang_ki_ki_nang" />
+      <block type="vbai_tham_so" />
+      <block type="vbai_ki_nang_loi">
+        <value name="LOI"><shadow type="text"><field name="TEXT">kĩ năng không làm được</field></shadow></value>
+      </block>
+      <block type="vbai_so_buoc" />
+      <block type="vbai_hoi_lai" />
+      <block type="vbai_can_hoi_nguoi" />
+      <block type="vbai_buoc_ke">
+        <value name="TRANG_THAI"><shadow type="text"><field name="TEXT"></field></shadow></value>
+        <value name="KI_NANG"><shadow type="text"><field name="TEXT">di_thang,xoay,dung,hoi_nguoi</field></shadow></value>
+      </block>
+      <block type="vbai_bao_loi">
+        <value name="BUOC"><shadow type="math_number"><field name="NUM">0</field></shadow></value>
+        <value name="LOI"><shadow type="text"><field name="TEXT">kẹt</field></shadow></value>
+        <value name="SO_LAN"><shadow type="math_number"><field name="NUM">1</field></shadow></value>
+        <value name="TRANG_THAI"><shadow type="text"><field name="TEXT"></field></shadow></value>
+      </block>
+    </category>
+    <category id="vbai-su-kien" name="{{VBAI_CAT_SU_KIEN}}" colour="#4d7c0f" icon="bolt">
+      <block type="vbai_su_kien" />
+      <block type="vbai_su_kien_tu_do">
+        <value name="MO_TA"><shadow type="text"><field name="TEXT">có người đi qua</field></shadow></value>
+      </block>
+      <block type="vbai_su_kien_xay_ra" />
+      <block type="vbai_cho_su_kien">
+        <value name="GIAY"><shadow type="math_number"><field name="NUM">10</field></shadow></value>
+      </block>
+    </category>
+    <category id="vbai-hoi-chu" name="{{VBAI_CAT_HOI_CHU}}" colour="#475569" icon="question">
+      <block type="vbai_hoi_chu">
+        <value name="CAU_HOI"><shadow type="text"><field name="TEXT">Tại sao bầu trời màu xanh?</field></shadow></value>
+        <value name="TOI_DA"><shadow type="math_number"><field name="NUM">30</field></shadow></value>
+        <value name="TRANG_THAI"><shadow type="text"><field name="TEXT"></field></shadow></value>
+      </block>
+      <block type="vbai_cau_tra_loi_chu" />
+    </category>
+  </category>
+</xml>
